@@ -76,5 +76,4 @@ Cinco fuentes de la Ciudad de México y la Zona Metropolitana del Valle de Méxi
 **Sin rastreadores ni costos.** Sin cookies de terceros ni analítica (`gatherUsageStats=false`); mapa con teselas abiertas.
 
 ## Créditos
-Equipo 01, TecNM Campus Tláhuac III. Integrantes: _(completar)_ · Asesor/a: _(completar)_.
-Construido con pandas, NumPy, scikit-learn, Plotly y Streamlit.
+Equipo 01, TecNM Campus Tláhuac III. 
