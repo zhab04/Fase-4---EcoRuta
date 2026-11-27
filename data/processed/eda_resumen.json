@@ -1,0 +1,72 @@
+{
+  "picos": {
+    "habil": {
+      "pico_matutino": 8,
+      "pico_vespertino": 18,
+      "valor_matutino": 747.35,
+      "valor_vespertino": 691.15,
+      "valle_mediodia": 233.6,
+      "bimodal": true
+    },
+    "fin_semana": {
+      "pico": 12,
+      "valor_pico": 795.875,
+      "unimodal_mediodia": true
+    },
+    "razon_total_habil_vs_fin": 0.9278483253665524
+  },
+  "lluvia": [
+    {
+      "categoria": "Sin lluvia",
+      "horas": 24339,
+      "indice": 1.0,
+      "cambio_pct": 0.0
+    },
+    {
+      "categoria": "Ligera (≤2.5 mm/h)",
+      "horas": 209,
+      "indice": 0.8841528634577926,
+      "cambio_pct": -11.584713654220735
+    },
+    {
+      "categoria": "Moderada (2.5–7.5)",
+      "horas": 751,
+      "indice": 0.753930570422691,
+      "cambio_pct": -24.606942957730904
+    },
+    {
+      "categoria": "Fuerte (>7.5)",
+      "horas": 237,
+      "indice": 0.5142071933996183,
+      "cambio_pct": -48.57928066003817
+    }
+  ],
+  "territorial": [
+    {
+      "tipo_zona": "Central",
+      "zonas": 4,
+      "estaciones": 19,
+      "poblacion_miles": 2007,
+      "km_ciclovia": 199,
+      "viajes": 161844,
+      "siniestros": 585,
+      "km_ciclovia_por_100k_hab": 9.92,
+      "estaciones_por_100k_hab": 0.95,
+      "viajes_por_estacion_hora": 12.68,
+      "siniestros_por_100k_hab": 29.1
+    },
+    {
+      "tipo_zona": "Periférica",
+      "zonas": 11,
+      "estaciones": 19,
+      "poblacion_miles": 9612,
+      "km_ciclovia": 73,
+      "viajes": 44414,
+      "siniestros": 976,
+      "km_ciclovia_por_100k_hab": 0.76,
+      "estaciones_por_100k_hab": 0.2,
+      "viajes_por_estacion_hora": 3.48,
+      "siniestros_por_100k_hab": 10.2
+    }
+  ]
+}

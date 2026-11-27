@@ -1,0 +1,46 @@
+interseccion,zona,siniestros,score_riesgo,fatales,lat,lon,rank
+Av. Principal y Eje Vial (Cuauhtémoc),Cuauhtémoc,68,120,4,19.441968661764708,-99.16343822058823,1
+Calzada Troncal y Circuito (Álvaro Obregón),Álvaro Obregón,42,74,1,19.395691547619048,-99.24470076190475,2
+Calzada Troncal y Circuito (Miguel Hidalgo),Miguel Hidalgo,40,74,5,19.429245225,-99.211170925,3
+Calzada Troncal y Circuito (Cuauhtémoc),Cuauhtémoc,42,66,1,19.41826192857143,-99.1602250952381,4
+Cruce Ferrocarril y Av. Escuela (Nezahualcóyotl),Nezahualcóyotl,31,65,3,19.38549770967742,-99.02315641935485,5
+Cruce Ferrocarril y Av. Escuela (Iztapalapa),Iztapalapa,35,61,2,19.360091514285713,-99.02549682857143,6
+Glorieta Norte (Gustavo A. Madero),Gustavo A. Madero,34,60,0,19.50744344117647,-99.11998173529412,7
+Periférico y Av. Transversal (Benito Juárez),Benito Juárez,40,58,0,19.378108925,-99.14961389999999,8
+Glorieta Norte (Ecatepec),Ecatepec,35,55,0,19.59453362857143,-99.03578825714287,9
+Periférico y Av. Transversal (Cuauhtémoc),Cuauhtémoc,32,54,1,19.4535550625,-99.1521878125,10
+Av. Central y Calle Mercado (Benito Juárez),Benito Juárez,26,52,3,19.366887038461538,-99.1683008076923,11
+Periférico y Av. Transversal (Naucalpan),Naucalpan,30,52,1,19.513772866666667,-99.2612919,12
+Av. Principal y Eje Vial (Tláhuac),Tláhuac,27,49,3,19.29396762962963,-99.01765792592593,13
+Av. Principal y Eje Vial (Iztapalapa),Iztapalapa,27,47,1,19.377028629629628,-99.05819388888888,14
+Periférico y Av. Transversal (Miguel Hidalgo),Miguel Hidalgo,28,42,1,19.430030821428574,-99.20638589285714,15
+Av. Central y Calle Mercado (Coyoacán),Coyoacán,23,37,1,19.328918260869564,-99.160971,16
+Cruce Ferrocarril y Av. Escuela (Ecatepec),Ecatepec,18,36,1,19.61954105555556,-99.06947205555555,17
+Av. Central y Calle Mercado (Tlalnepantla),Tlalnepantla,21,35,1,19.533188333333335,-99.18516400000001,18
+Av. Principal y Eje Vial (Ecatepec),Ecatepec,21,35,1,19.606954952380953,-99.04249680952381,19
+Av. Principal y Eje Vial (Chalco),Chalco,18,30,1,19.263575944444444,-98.89451405555556,20
+Av. Central y Calle Mercado (Miguel Hidalgo),Miguel Hidalgo,13,29,3,19.423442153846153,-99.19606407692308,21
+Glorieta Norte (Coyoacán),Coyoacán,17,29,2,19.35344517647059,-99.14114305882353,22
+Glorieta Norte (Benito Juárez),Benito Juárez,17,29,1,19.374635411764707,-99.17736347058823,23
+Av. Central y Calle Mercado (Tecámac),Tecámac,14,28,1,19.70635107142857,-98.96340035714286,24
+Glorieta Norte (Tlalnepantla),Tlalnepantla,17,27,1,19.508029999999998,-99.19262064705882,25
+Cruce Ferrocarril y Av. Escuela (Gustavo A. Madero),Gustavo A. Madero,16,26,0,19.5015915625,-99.1201208125,26
+Calzada Troncal y Circuito (Iztapalapa),Iztapalapa,14,24,2,19.34250457142857,-99.08180921428571,27
+Av. Central y Calle Mercado (Naucalpan),Naucalpan,14,24,1,19.485037142857145,-99.27963492857143,28
+Av. Principal y Eje Vial (Gustavo A. Madero),Gustavo A. Madero,15,23,0,19.470999,-99.12059806666666,29
+Av. Principal y Eje Vial (Nezahualcóyotl),Nezahualcóyotl,17,23,0,19.404519588235296,-99.0108135882353,30
+Periférico y Av. Transversal (Tláhuac),Tláhuac,13,23,1,19.279250769230767,-98.99785361538463,31
+Periférico y Av. Transversal (Álvaro Obregón),Álvaro Obregón,14,22,0,19.355597142857143,-99.23825207142856,32
+Glorieta Norte (Naucalpan),Naucalpan,14,22,0,19.49679564285714,-99.22366635714286,33
+Calzada Troncal y Circuito (Texcoco),Texcoco,14,20,0,19.534834071428573,-98.87637314285715,34
+Calzada Troncal y Circuito (Nezahualcóyotl),Nezahualcóyotl,16,20,0,19.4071958125,-99.0083879375,35
+Cruce Ferrocarril y Av. Escuela (Coyoacán),Coyoacán,12,18,1,19.358121,-99.17356675,36
+Calzada Troncal y Circuito (Tláhuac),Tláhuac,11,17,0,19.30396009090909,-99.031439,37
+Cruce Ferrocarril y Av. Escuela (Tlalnepantla),Tlalnepantla,7,13,1,19.53300642857143,-99.1916992857143,38
+Av. Central y Calle Mercado (Álvaro Obregón),Álvaro Obregón,8,12,1,19.342645625,-99.25891625,39
+Periférico y Av. Transversal (Tecámac),Tecámac,10,12,0,19.7104198,-98.9453551,40
+Av. Central y Calle Mercado (Texcoco),Texcoco,7,11,0,19.51256157142857,-98.8986512857143,41
+Glorieta Norte (Tecámac),Tecámac,9,11,0,19.69975022222222,-98.97192644444445,42
+Calzada Troncal y Circuito (Chalco),Chalco,10,10,0,19.257735500000003,-98.8993229,43
+Periférico y Av. Transversal (Texcoco),Texcoco,5,9,0,19.5121112,-98.8776912,44
+Periférico y Av. Transversal (Chalco),Chalco,5,7,0,19.2632114,-98.8688942,45

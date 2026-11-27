@@ -1,0 +1,16 @@
+zona,ambito,tipo_zona,km_ciclovia,poblacion_miles,km_por_100k_hab
+Cuauhtémoc,CDMX,Central,78,545,14.31
+Miguel Hidalgo,CDMX,Central,52,414,12.56
+Benito Juárez,CDMX,Central,41,434,9.45
+Coyoacán,CDMX,Central,28,614,4.56
+Gustavo A. Madero,CDMX,Periférica,14,1173,1.19
+Iztapalapa,CDMX,Periférica,9,1835,0.49
+Tláhuac,CDMX,Periférica,11,392,2.81
+Álvaro Obregón,CDMX,Periférica,12,760,1.58
+Naucalpan,Estado de México,Periférica,8,834,0.96
+Tlalnepantla,Estado de México,Periférica,6,672,0.89
+Ecatepec,Estado de México,Periférica,4,1645,0.24
+Nezahualcóyotl,Estado de México,Periférica,3,1077,0.28
+Chalco,Estado de México,Periférica,1,400,0.25
+Texcoco,Estado de México,Periférica,3,277,1.08
+Tecámac,Estado de México,Periférica,2,547,0.37

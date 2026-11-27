@@ -1,0 +1,39 @@
+estacion_id,nombre_estacion,zona,lat,lon,capacidad,ambito,tipo_zona,indice_riesgo,nivel_riesgo,demanda_total
+CUA-01,Estación Cuauhtémoc 1,Cuauhtémoc,19.435038,-99.15832,25,CDMX,Central,86.8,Alto,7042
+CUA-02,Estación Cuauhtémoc 2,Cuauhtémoc,19.440125,-99.165608,36,CDMX,Central,89.2,Alto,7611
+CUA-03,Estación Cuauhtémoc 3,Cuauhtémoc,19.422183,-99.148977,32,CDMX,Central,53.9,Alto,8971
+CUA-04,Estación Cuauhtémoc 4,Cuauhtémoc,19.432466,-99.156824,34,CDMX,Central,87.4,Alto,7904
+CUA-05,Estación Cuauhtémoc 5,Cuauhtémoc,19.439635,-99.143778,34,CDMX,Central,16.2,Bajo,12436
+CUA-06,Estación Cuauhtémoc 6,Cuauhtémoc,19.441618,-99.14626,31,CDMX,Central,30.5,Medio,11024
+MHI-01,Estación Miguel Hidalgo 1,Miguel Hidalgo,19.421626,-99.19705,37,CDMX,Central,52.1,Alto,9695
+MHI-02,Estación Miguel Hidalgo 2,Miguel Hidalgo,19.435528,-99.200399,16,CDMX,Central,89.8,Alto,7266
+MHI-03,Estación Miguel Hidalgo 3,Miguel Hidalgo,19.427021,-99.205447,16,CDMX,Central,95.2,Alto,9872
+MHI-04,Estación Miguel Hidalgo 4,Miguel Hidalgo,19.427264,-99.203427,39,CDMX,Central,100.0,Alto,10004
+MHI-05,Estación Miguel Hidalgo 5,Miguel Hidalgo,19.425683,-99.195742,27,CDMX,Central,56.9,Alto,11415
+BJU-01,Estación Benito Juárez 1,Benito Juárez,19.376002,-99.155553,16,CDMX,Central,50.9,Alto,6307
+BJU-02,Estación Benito Juárez 2,Benito Juárez,19.389833,-99.162251,25,CDMX,Central,18.0,Medio,7172
+BJU-03,Estación Benito Juárez 3,Benito Juárez,19.36619,-99.154072,23,CDMX,Central,45.5,Alto,6101
+BJU-04,Estación Benito Juárez 4,Benito Juárez,19.381732,-99.159912,32,CDMX,Central,55.7,Alto,14149
+BJU-05,Estación Benito Juárez 5,Benito Juárez,19.366104,-99.153795,26,CDMX,Central,42.5,Alto,6817
+COY-01,Estación Coyoacán 1,Coyoacán,19.352646,-99.157355,34,CDMX,Central,9.0,Bajo,6812
+COY-02,Estación Coyoacán 2,Coyoacán,19.348557,-99.160767,35,CDMX,Central,10.2,Bajo,5121
+COY-03,Estación Coyoacán 3,Coyoacán,19.34845,-99.154729,30,CDMX,Central,19.2,Medio,6125
+GAM-01,Estación Gustavo A. Madero 1,Gustavo A. Madero,19.488731,-99.112459,18,CDMX,Periférica,15.6,Bajo,3345
+GAM-02,Estación Gustavo A. Madero 2,Gustavo A. Madero,19.485613,-99.10795,26,CDMX,Periférica,3.0,Bajo,4212
+IZT-01,Estación Iztapalapa 1,Iztapalapa,19.352443,-99.065763,32,CDMX,Periférica,6.6,Bajo,2968
+IZT-02,Estación Iztapalapa 2,Iztapalapa,19.349889,-99.064201,21,CDMX,Periférica,6.0,Bajo,4139
+TLH-01,Estación Tláhuac 1,Tláhuac,19.280073,-98.997254,17,CDMX,Periférica,21.6,Medio,2051
+TLH-02,Estación Tláhuac 2,Tláhuac,19.273537,-99.007679,29,CDMX,Periférica,17.4,Medio,1621
+AOB-01,Estación Álvaro Obregón 1,Álvaro Obregón,19.36369,-99.24431,30,CDMX,Periférica,16.2,Medio,3756
+AOB-02,Estación Álvaro Obregón 2,Álvaro Obregón,19.365347,-99.25279,23,CDMX,Periférica,3.6,Bajo,3336
+NAU-01,Estación Naucalpan 1,Naucalpan,19.485464,-99.24113,25,Estado de México,Periférica,9.0,Bajo,2129
+NAU-02,Estación Naucalpan 2,Naucalpan,19.468395,-99.248666,35,Estado de México,Periférica,4.8,Bajo,2992
+TLA-01,Estación Tlalnepantla 1,Tlalnepantla,19.543977,-99.193861,16,Estado de México,Periférica,19.2,Medio,2147
+TLA-02,Estación Tlalnepantla 2,Tlalnepantla,19.545524,-99.198418,27,Estado de México,Periférica,4.2,Bajo,2361
+ECA-01,Estación Ecatepec 1,Ecatepec,19.606005,-99.062475,34,Estado de México,Periférica,16.2,Medio,1645
+ECA-02,Estación Ecatepec 2,Ecatepec,19.604654,-99.065295,23,Estado de México,Periférica,15.0,Bajo,1014
+NEZ-01,Estación Nezahualcóyotl 1,Nezahualcóyotl,19.396946,-99.023567,15,Estado de México,Periférica,37.1,Medio,1512
+NEZ-02,Estación Nezahualcóyotl 2,Nezahualcóyotl,19.403896,-99.017755,37,Estado de México,Periférica,31.1,Medio,2188
+CHA-01,Estación Chalco 1,Chalco,19.267846,-98.893428,27,Estado de México,Periférica,26.3,Medio,1022
+TEX-01,Estación Texcoco 1,Texcoco,19.522323,-98.883788,20,Estado de México,Periférica,16.8,Medio,850
+TEC-01,Estación Tecámac 1,Tecámac,19.712362,-98.982499,22,Estado de México,Periférica,5.4,Bajo,1126

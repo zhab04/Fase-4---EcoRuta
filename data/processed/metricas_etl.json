@@ -1,0 +1,25 @@
+{
+  "viajes_filas_raw": 220067,
+  "viajes_columnas_pii_eliminadas": [
+    "usuario_id",
+    "genero",
+    "edad"
+  ],
+  "viajes_duplicados_eliminados": 6410,
+  "viajes_duracion_invalida_eliminados": 7399,
+  "viajes_filas_limpias": 206258,
+  "eficiencia_procesamiento_pct": 93.73,
+  "clima_filas_raw": 10282,
+  "clima_nulos_precipitacion_imputados": 320,
+  "clima_filas_limpias": 10080,
+  "siniestros_filas_raw": 1648,
+  "siniestros_columnas_pii_eliminadas": [
+    "nombre_lesionado",
+    "edad_lesionado",
+    "sexo_lesionado"
+  ],
+  "siniestros_coordenadas_invalidas_eliminadas": 39,
+  "siniestros_filas_limpias": 1561,
+  "demanda_filas_modelo": 25536,
+  "cumple_meta_eficiencia_90": true
+}

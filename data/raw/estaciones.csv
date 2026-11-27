@@ -1,0 +1,39 @@
+estacion_id,nombre_estacion,zona,lat,lon,capacidad
+CUA-01,Estación Cuauhtémoc 1,Cuauhtémoc,19.435038,-99.15832,25
+CUA-02,Estación Cuauhtémoc 2,Cuauhtémoc,19.440125,-99.165608,36
+CUA-03,Estación Cuauhtémoc 3,Cuauhtémoc,19.422183,-99.148977,32
+CUA-04,Estación Cuauhtémoc 4,Cuauhtémoc,19.432466,-99.156824,34
+CUA-05,Estación Cuauhtémoc 5,Cuauhtémoc,19.439635,-99.143778,34
+CUA-06,Estación Cuauhtémoc 6,Cuauhtémoc,19.441618,-99.14626,31
+MHI-01,Estación Miguel Hidalgo 1,Miguel Hidalgo,19.421626,-99.19705,37
+MHI-02,Estación Miguel Hidalgo 2,Miguel Hidalgo,19.435528,-99.200399,16
+MHI-03,Estación Miguel Hidalgo 3,Miguel Hidalgo,19.427021,-99.205447,16
+MHI-04,Estación Miguel Hidalgo 4,Miguel Hidalgo,19.427264,-99.203427,39
+MHI-05,Estación Miguel Hidalgo 5,Miguel Hidalgo,19.425683,-99.195742,27
+BJU-01,Estación Benito Juárez 1,Benito Juárez,19.376002,-99.155553,16
+BJU-02,Estación Benito Juárez 2,Benito Juárez,19.389833,-99.162251,25
+BJU-03,Estación Benito Juárez 3,Benito Juárez,19.36619,-99.154072,23
+BJU-04,Estación Benito Juárez 4,Benito Juárez,19.381732,-99.159912,32
+BJU-05,Estación Benito Juárez 5,Benito Juárez,19.366104,-99.153795,26
+COY-01,Estación Coyoacán 1,Coyoacán,19.352646,-99.157355,34
+COY-02,Estación Coyoacán 2,Coyoacán,19.348557,-99.160767,35
+COY-03,Estación Coyoacán 3,Coyoacán,19.34845,-99.154729,30
+GAM-01,Estación Gustavo A. Madero 1,Gustavo A. Madero,19.488731,-99.112459,18
+GAM-02,Estación Gustavo A. Madero 2,Gustavo A. Madero,19.485613,-99.10795,26
+IZT-01,Estación Iztapalapa 1,Iztapalapa,19.352443,-99.065763,32
+IZT-02,Estación Iztapalapa 2,Iztapalapa,19.349889,-99.064201,21
+TLH-01,Estación Tláhuac 1,Tláhuac,19.280073,-98.997254,17
+TLH-02,Estación Tláhuac 2,Tláhuac,19.273537,-99.007679,29
+AOB-01,Estación Álvaro Obregón 1,Álvaro Obregón,19.36369,-99.24431,30
+AOB-02,Estación Álvaro Obregón 2,Álvaro Obregón,19.365347,-99.25279,23
+NAU-01,Estación Naucalpan 1,Naucalpan,19.485464,-99.24113,25
+NAU-02,Estación Naucalpan 2,Naucalpan,19.468395,-99.248666,35
+TLA-01,Estación Tlalnepantla 1,Tlalnepantla,19.543977,-99.193861,16
+TLA-02,Estación Tlalnepantla 2,Tlalnepantla,19.545524,-99.198418,27
+ECA-01,Estación Ecatepec 1,Ecatepec,19.606005,-99.062475,34
+ECA-02,Estación Ecatepec 2,Ecatepec,19.604654,-99.065295,23
+NEZ-01,Estación Nezahualcóyotl 1,Nezahualcóyotl,19.396946,-99.023567,15
+NEZ-02,Estación Nezahualcóyotl 2,Nezahualcóyotl,19.403896,-99.017755,37
+CHA-01,Estación Chalco 1,Chalco,19.267846,-98.893428,27
+TEX-01,Estación Texcoco 1,Texcoco,19.522323,-98.883788,20
+TEC-01,Estación Tecámac 1,Tecámac,19.712362,-98.982499,22
